@@ -57,8 +57,22 @@ gcc parking.c -o parking
 ## Conclusion
 This project helps to understand the basic concepts of C programming. It provides a simple way to manage parking slots and vehicle information.
 
+
 ## Team Members
-Add the names and register numbers of all three team members here.
+
+| No. | Name | Register Number |
+|---|---|---|
+| 1 | Prithika K | 7376262AD318 |
+| 2 | Priyadharshini V | 7376262AD320 |
+| 3 | Prithi M | 7376262AD317 |
+
+## Team Details
+
+- **Team Number:** 20
+- **Faculty:** Sundara Murthy S
+- **Academic Year:** 2026–27
+- **Semester:** I
+- **Course:** 26GE005 – Problem Solving Using C
 
 ## Course Details
 **Course Code:** 26GE005
