@@ -46,12 +46,12 @@ gcc parking.c -o parking
 ![Park Vehicle](01_Park_Vehicle.png)
 
 ### 2. Display Parking Slots
-![Display Slots](02_Display_Slots.png)
+![Display Parking Slots](02_Display_Slots.png)
 
-### 3. Remove Car
+### 3. Remove Car and Calculate Fee
 ![Remove Car](03_Remove_Car_Fee.png)
 
-### 4. Remove Bike
+### 4. Remove Bike and Calculate Fee
 ![Remove Bike](04_Remove_Bike_Fee.png)
 
 ## Conclusion
